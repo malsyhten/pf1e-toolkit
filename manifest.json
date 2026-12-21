@@ -1,0 +1,9 @@
+{
+	"id": "pf1e-toolkit",
+	"name": "PF1e Toolkit",
+	"version": "0.1.0",
+	"minAppVersion": "1.15.1",
+	"description": "Pathfinder 1e tools for Obsidian: bestiary-style stat blocks, a live party HUD, an encounter tracker, and GM screen tools.",
+	"author": "Mal Syhten",
+	"isDesktopOnly": false
+}

@@ -1,0 +1,23 @@
+{
+	"name": "pf1e-toolkit",
+	"version": "0.1.0",
+	"description": "Pathfinder 1e tools for Obsidian: stat blocks, party HUD, encounter tracker, GM screen.",
+	"main": "main.js",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+	},
+	"keywords": ["obsidian", "pathfinder"],
+	"author": "Mal Syhten",
+	"license": "MIT",
+	"devDependencies": {
+		"@types/js-yaml": "^4.0.9",
+		"@types/node": "^20.11.0",
+		"esbuild": "^0.20.0",
+		"obsidian": "latest",
+		"typescript": "^5.3.0"
+	},
+	"dependencies": {
+		"js-yaml": "^4.1.0"
+	}
+}
