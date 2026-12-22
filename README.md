@@ -4,6 +4,8 @@ Pathfinder 1st Edition tools for running games in Obsidian: stat blocks you can 
 
 Everything is driven by code blocks in your notes, so your prep stays plain Markdown.
 
+**Full documentation:** [docs/](docs/README.md). New here? Start with [Getting started](docs/getting-started.md).
+
 ## Features
 
 ### Stat blocks
@@ -45,19 +47,19 @@ Point **Settings → PF1e Toolkit → HeroLab export folder** at a folder of Her
 
 ````markdown
 ```pf1e-party
-characters: [Ezren, Merisiel]
+characters: [Aldric, Brynn]
 showCompanions: true
 ```
 ````
 
-Leave out `characters` to show everyone. A `pf1e-sheet` block with `character: Ezren` shows one character's full sheet. Current HP can be edited from the HUD, sheets and encounters.
+Leave out `characters` to show everyone. A `pf1e-sheet` block with `character: Aldric` shows one character's full sheet. Current HP can be edited from the HUD, sheets and encounters.
 
 ### Encounter tracker
 
 ````markdown
 ```encounter
 name: Ambush at the bridge
-party: [Ezren, Merisiel]
+party: [Aldric, Brynn]
 monsters:
   - name: Goblin
     count: 4
