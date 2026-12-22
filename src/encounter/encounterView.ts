@@ -453,7 +453,7 @@ export function renderEncounter(
 	if (callbacks.isAddEnemyOpen()) {
 		const addEnemyForm = root.createDiv({ cls: "pf1e-encounter-add-enemy" });
 		const nameInput = addEnemyForm.createEl("input", {
-			attr: { type: "text", placeholder: "Monster name (matches a ```statblock)" },
+			attr: { type: "text", placeholder: "Monster name (matches a stat block)" },
 		});
 		const countInput = addEnemyForm.createEl("input", {
 			cls: "pf1e-encounter-add-enemy-count",

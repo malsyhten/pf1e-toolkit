@@ -159,10 +159,13 @@ export function parseHeroLabStatblocks(source: string, sourceFile: string): Mons
 	});
 }
 
-/** Regex-extract every ```statblock fence body from a note's raw markdown. */
+/** Regex-extract every YAML stat block fence body from a note's raw markdown: the toolkit's own
+ * ```pf1e-statblock and the plain ```statblock. Both are searched whichever of them the toolkit
+ * renders, because when Fantasy Statblocks owns `statblock`, `pf1e-statblock` is the only fence a
+ * user can write toolkit cards in, and an encounter has to find those monsters too. */
 export function extractStatblockFences(markdown: string): string[] {
 	const fences: string[] = [];
-	const re = /```statblock\r?\n([\s\S]*?)```/g;
+	const re = /```(?:pf1e-)?statblock[^\S\n]*\r?\n([\s\S]*?)```/g;
 	let m: RegExpExecArray | null;
 	while ((m = re.exec(markdown)) !== null) fences.push(m[1]);
 	return fences;
@@ -171,7 +174,7 @@ export function extractStatblockFences(markdown: string): string[] {
 /** Regex-extract every ```herolab fence body from a note's raw markdown. */
 export function extractHeroLabFences(markdown: string): string[] {
 	const fences: string[] = [];
-	const re = /```herolab\r?\n([\s\S]*?)```/gi;
+	const re = /```herolab[^\S\n]*\r?\n([\s\S]*?)```/gi;
 	let m: RegExpExecArray | null;
 	while ((m = re.exec(markdown)) !== null) fences.push(m[1]);
 	return fences;
